@@ -1,4 +1,4 @@
-#include "pch.h"
+﻿#include "pch.h"
 #include "goal.h"
 #include "resourcepath.h"
 
@@ -19,7 +19,7 @@ bool Goal::Initialize()
 	_handle = LoadGraph(path.data());
 
 	// Goal の位置
-	_pos = v::VGet(0.0f, 200.0f, 100.0f);
+	_pos = v::VGet(2000.0f, 1800.0f, -100.0f);
 
 	// カプセルの設定
 	_col_sub_y = 80.0f;

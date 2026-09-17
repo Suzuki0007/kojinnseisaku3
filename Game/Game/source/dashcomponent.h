@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "charabase.h"
 
 namespace dash

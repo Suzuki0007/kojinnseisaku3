@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "pch.h"
 
 // std::string_view_literalsとはstd::string_view型を一瞬で作成することができる。
@@ -14,7 +14,7 @@ public:
 	inline constexpr static std::array Enemy =
 	{
 		// svはstring_viewのリテラルを作るためのもの
-		std::make_pair("Enemy"sv, "res/PoorEnemyMelee/PoorEnemy.mv1"sv),
+		std::make_pair("Enemy"sv, "res/Enemy/boss_model_005.mv1"sv),
 	};
 
 	inline constexpr static std::array Player =

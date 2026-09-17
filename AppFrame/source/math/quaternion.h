@@ -1,6 +1,10 @@
 ﻿#pragma once
 #include "pch.h"
 
+
+// クォータニオン(四元数)クラス
+// クォータニオン、3D空間での回転を表現するための数学的な構造です。
+// クォータニオン、スカラー部分とベクトル部分から構成され、通常は w + xi + yj + zk の形で表されます。
 template<std::floating_point T>
 class Quaternion
 {

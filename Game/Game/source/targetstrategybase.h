@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "targetstrategy.h"
 
 class TargetStrategyBase : public ITargetStrategy

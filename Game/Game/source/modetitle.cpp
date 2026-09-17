@@ -53,10 +53,10 @@ bool ModeTitle::Render()
 	base::Render();
 	int x = 200, y = 200, size = 64;
     SetFontSize(size);
-    DrawFormatString(350, y, GetColor(255, 255, 0), "ルアコマンド");
+    DrawFormatString(500, y, GetColor(255, 255, 0), "疾空の一閃");
     y += 64;
-    // 操作説明はフォントを小さくする
     SetFontSize(size / 2);
-    DrawFormatString(x + 100, y + 200, GetColor(255, 255, 255), "キーボード:Zまだはパッド:Aでスタート");
+    DrawFormatString(x + 300, y + 200, GetColor(255, 255, 255), "パッド:Aでスタート");
+	//キーボード:Zまだは
 	return true;
 }

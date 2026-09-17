@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "hitinfo.h"
 
 namespace hit

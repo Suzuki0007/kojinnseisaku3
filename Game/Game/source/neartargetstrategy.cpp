@@ -1,4 +1,4 @@
-#include "pch.h"
+﻿#include "pch.h"
 #include "neartargetstrategy.h"
 
 NearTargetScreenStrategy::NearTargetScreenStrategy(float maxDistance)
@@ -60,7 +60,6 @@ NearTargetStrategy::NearTargetStrategy(float maxDistance)
 
 }
 
-// 敵用
 // ComputeScore関数は、ターゲットキャラクターと自身の位置を比較して距離を計算し、その距離をスコアとして返す
 std::optional<TargetInfo> NearTargetStrategy::ComputeScore
 (

@@ -365,13 +365,22 @@ bool Player::Process()
 	// 処理前のステータスを保存しておく
 	CharaBase::STATUS old_status = _status;
 
+	bool isDebugCamera = _cam && _cam->GetDebugMode();
+
 	Vec4 moveVector = v::VGet(0.0f, 0.0f, 0.0f);
 
 	// 移動処理
-	moveVector = MoveVector(key);
-	CheckActionInput(trg, moveVector);
+	if(!isDebugCamera)
+	{
+		// 移動処理
+		moveVector = MoveVector(key);
+		CheckActionInput(trg, moveVector);
+	}
 	ExcecuteMovement(moveVector, old_status);
-	Targeting(input);
+	if(!isDebugCamera)
+	{
+		Targeting(input);
+	}
 
 	//ChangeAnim(old_status);
 	_anim->Update(1.0f);
@@ -391,12 +400,12 @@ bool Player::Render()
 	{
 		_targetComponent->Render();
 	}
-	if(_cam)
-	{
-		_cam->DrawDebugFov();
-	}
+	//if(_cam)
+	//{
+	//	_cam->DrawDebugFov();
+	//}
 
-	DrawFormatString(10, 10, GetColor(255, 255, 255), "Player Pos: (%.2f, %.2f, %.2f)", _pos.x, _pos.y, _pos.z);
+	//DrawFormatString(400, 10, GetColor(255, 255, 255), "Player Pos: (%.2f, %.2f, %.2f)", _pos.x, _pos.y, _pos.z);
 
     return true;
 

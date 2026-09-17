@@ -34,6 +34,10 @@ public:
 	void DrawDebugFov(float length = 3000.0f) const;
 	void ApplyShakeOffset(const Vec4& offset);
 
+	void SetDebugMode(bool enable);
+	bool GetDebugMode() const { return _debugMode; }
+	bool DebugProcess();
+
 	Vec4 _v_pos;
 	Vec4 _v_target;
 	float _clip_near;
@@ -49,5 +53,10 @@ protected:
 	float _horizontalDist{ 0.0f }; // カメラとターゲットの水平距離
 
 	bool _isLock{ true }; // カメラのロック状態
+
+	bool  _debugMode = false;
+	float _debugYaw = 0.0f;
+	float _debugPitch = 0.0f;
+	Vec4  _debugPos;
 };
 

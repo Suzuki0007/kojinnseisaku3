@@ -129,13 +129,13 @@ bool ModeGame::Initialize()
 
 	std::vector<Vec4> cube_positions =
 	{
-		v::VGet(-1204.0f, 0.0f, 1700.0f),
-		v::VGet(-1500.0f, 250.0f, -1600.0f),
-		v::VGet(-950.0f, 0.0f, -1600.0f),
-		v::VGet(-1200.0f, 0.0f, 1700.0f),
 		v::VGet(1070.0f, 0.0f, -35.0f),
 		v::VGet(750.0f, 200.0f, -35.0f),
-		v::VGet(6000.0f, 0.0f, 1500.0f)
+		v::VGet(-750.0f, 500.0f, -100.0f),
+		v::VGet(-1000.0f, 750.0f, -2500.0f),
+		v::VGet(2200.0f, 2000.0f, -2544.0f),
+		v::VGet(750.0f, 200.0f, -35.0f),
+		v::VGet(2000.0f, 1500.0f, -100.0f)
 	};
 
 	for(size_t i = 0; i < _cube.size(); i++)
@@ -146,12 +146,12 @@ bool ModeGame::Initialize()
 
 	std::vector<Vec4> enemy_positions =
 	{
-		v::VGet(-1350.0f, 400.0f, -1600.0f),
-		v::VGet(650.0f,400.0f, 1500.0f),
-		v::VGet(1100.0f, 0.0f, 150.0f),
-		v::VGet(-1200.0f,100.0f, 1700.0f),
-		v::VGet(150.0f, 0.0f, -3700.0f),
-		v::VGet(6000.0f, 100.0f, 1500.0f)
+		v::VGet(-750.0f, 900.0f, -100.0f),
+		v::VGet(-500.0f,800.0f, -1500.0f),
+		v::VGet(-950.0f, 800.0f, -2000.0f),
+		v::VGet(50.0f,1500.0f, -2500.0f),
+		v::VGet(1500.0f, 2000.0f, -2500.0f),
+		v::VGet(2000.0f, 1800.0f, -750.0f)
 	};
 
 	auto& enemy = GetEnemies();
@@ -277,6 +277,11 @@ bool ModeGame::IsHitCircle(CharaBase* c1, CharaBase* c2)
 // プレイヤーのカメラ情報表示
 bool ModeGame::PlayerCameraInfo()
 {
+	if(_camera->GetDebugMode())
+	{
+		return false;
+	}
+
 	auto* player = GetPlayer();
 
 	if(!player || !_camera)
@@ -469,22 +474,22 @@ bool ModeGame::Process()
 		UpdateCheckAttackCollision();
 		PlayerCameraInfo();
 
-		// フィールド上の敵が全滅したかのチェック
-		int alive_count = 0;
-		for(auto& enemy : enemies)
-		{
-			if(enemy->IsAlive()) ++alive_count;//  生きている敵の数をカウント
-		}
-		if(alive_count == 0)
-		{
-			_is_gameover = true;
-			ModeServer::GetInstance()->SkipProcessUnderLayer();
+		//// フィールド上の敵が全滅したかのチェック
+		//int alive_count = 0;
+		//for(auto& enemy : enemies)
+		//{
+		//	if(enemy->IsAlive()) ++alive_count;//  生きている敵の数をカウント
+		//}
+		//if(alive_count == 0)
+		//{
+		//	_is_gameover = true;
+		//	ModeServer::GetInstance()->SkipProcessUnderLayer();
 
-			int elapsed_sec = static_cast<int>(GetModeTm() / 1000);
-			int remaining = _time_limit - elapsed_sec;
-			if(remaining < 0) remaining = 0;
-			if(_final_remaining_time < 0) _final_remaining_time = remaining;
-		}
+		//	int elapsed_sec = static_cast<int>(GetModeTm() / 1000);
+		//	int remaining = _time_limit - elapsed_sec;
+		//	if(remaining < 0) remaining = 0;
+		//	if(_final_remaining_time < 0) _final_remaining_time = remaining;
+		//}
 	//}
 	if(_camera)
 	{
@@ -725,33 +730,33 @@ bool ModeGame::Render()
 	SetUsePixelShader(-1);
 	SetUseTextureToShader(0, -1);
 
-	DrawFormatString(
-		10,
-		200,
-		GetColor(0, 0, 0),
-		"Shader Handle: %d",
-		_distortionPixelShaderHandle
-	);
+	//DrawFormatString(
+	//	10,
+	//	200,
+	//	GetColor(0, 0, 0),
+	//	"Shader Handle: %d",
+	//	_distortionPixelShaderHandle
+	//);
 
     // 敵のHP情報を画面に表示（生存している敵のみ）と生存カウント取得
     // フォントサイズを小さくして表示する
     SetFontSize(16);
-	if(_coL)
-	{
-		int narg = 0;
-		int nresult = 0;
-		int ret = lua_resume(_coL, NULL, narg, &nresult);
+	//if(_coL)
+	//{
+	//	int narg = 0;
+	//	int nresult = 0;
+	//	int ret = lua_resume(_coL, NULL, narg, &nresult);
 
-		if(ret != LUA_YIELD)
-		{
-			// コルーチンが終了している（エラーも含む）
-			if(ret != 0)
-			{
-				_luaL_ErrMsg(_coL, ret);
-			}
-			_coL = NULL; // コルーチンはもう使えないので無効化
-		}
-	}
+	//	if(ret != LUA_YIELD)
+	//	{
+	//		// コルーチンが終了している（エラーも含む）
+	//		if(ret != 0)
+	//		{
+	//			_luaL_ErrMsg(_coL, ret);
+	//		}
+	//		_coL = NULL; // コルーチンはもう使えないので無効化
+	//	}
+	//}
 
 	 SetFontSize(64);
    

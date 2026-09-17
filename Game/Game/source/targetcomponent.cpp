@@ -1,4 +1,4 @@
-#include "pch.h"
+﻿#include "pch.h"
 #include "targetcomponent.h"
 
 TargetComponent::TargetComponent
@@ -72,8 +72,6 @@ bool TargetComponent::CycleTarget(CycleDirection dir)
 		return false;
 	}
 
-	//RefreshCandidate();
-
 	auto targets = _provider->GetTargets();
 
 	if(targets.empty())
@@ -84,11 +82,12 @@ bool TargetComponent::CycleTarget(CycleDirection dir)
 
 	if(_candidate.empty() || !_target)
 	{
-		return AcquireTarget();
+		return AcquireTarget();// ターゲットがない場合は新たにターゲットを取得する
 	}
 
 	TargetInfo* currentTarget = nullptr;
 
+	// 現在のターゲットが候補リストに含まれているかどうかを確認する
 	for(auto& info : _candidate)
 	{
 		if(info.target == _target)
@@ -106,6 +105,7 @@ bool TargetComponent::CycleTarget(CycleDirection dir)
 	TargetInfo* bestTarget = nullptr;
 	float bestDelta = 0.0f;
 
+	// 候補リストの中から、現在のターゲットに応じて、最も近いターゲットを選択する
 	for(auto& info : _candidate)
 	{
 		if(info.target == _target)
@@ -166,7 +166,6 @@ Vec4 TargetComponent::FaceTarget(const Vec4& currentDir, float t) const
 	}
 
 	Vec4 toTarget = v::VSub(_target->GetPos(), _owner->GetPos());
-	//toTarget.y = 0.0f;
 	
 	if(toTarget.Length() < target::K_MIN_DISTANCE)
 	{
@@ -203,7 +202,7 @@ void TargetComponent::RefreshCandidate()
 		.camera = _camera
 	};
 
-	_candidate = _strategy->CollectCandidate(context);
+	_candidate = _strategy->CollectCandidate(context);// ターゲット候補の更新
 
 	if(_target)
 	{

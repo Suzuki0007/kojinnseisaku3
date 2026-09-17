@@ -191,11 +191,13 @@ public:
 		return FromMatrix(m);
 	}
 
+	// 線形補間(Lerp)を行う関数
 	NDCE Quaternion<T> Lerp(const Quaternion<T>& q1, const Quaternion<T>& q2, T t) const noexcept
 	{
 		return ( q1 * ( T(1) - t ) + q2 * t ).Normalized();
 	}
 
+	// 球面線形補間(Slerp)を行う関数
 	[[nodiscard]] Quaternion<T> Slerp(const Quaternion<T>& q1, const Quaternion<T>& q2, T t) const noexcept
 	{
 		Quaternion<T> q = q1;
@@ -228,6 +230,7 @@ public:
 		return ( q * s0 ) + ( q2 * s1 );
 	}
 
+	// 2つの四元数の間を最大角度で回転させる関数
 	[[nodiscard]] Quaternion<T> RotateTowards(const Quaternion<T>& q1, const Quaternion<T>& q2, T maxAngle) const noexcept
 	{
 		T angle = Angle(q1, q2);
@@ -240,6 +243,7 @@ public:
 		return Slerp(q1, q2, t);
 	}
 
+	// 四元数を使ってベクトルを回転させる関数
 	[[nodiscard]] constexpr Vector4<T> RotateVector(const Quaternion<T>& q, const Vector4<T>& v) const noexcept
 	{
 		return Rotate(q, v);

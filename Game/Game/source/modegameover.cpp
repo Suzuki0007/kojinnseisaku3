@@ -47,13 +47,14 @@ bool  ModeGameOver::Render()
 	if(!base::Render()) { return false; }
 
 	// 中央付近に Game Over と倒した数と残り時間を表示
-	int cx = 300;
+	int cx = 200;
 	int cy = 200;
 	SetFontSize(64);
-	DrawFormatString(cx + 200, cy, GetColor(255, 255, 255), "ゲームクリア");
+	DrawFormatString(500, cy, GetColor(255, 255, 255), "ゲームクリア");
 	SetFontSize(32);
 	// 操作説明
-	DrawFormatString(cx + 50, cy + 300, GetColor(255, 255, 255), "キーボード:Zまだはパッド:Aでタイトルへ");
+	DrawFormatString(cx + 300, cy + 200, GetColor(255, 255, 255), "パッド:Aでタイトルへ");
+	//キーボード:Zまだは
 	// フォントサイズを戻す（他描画に影響しないように）
 	SetFontSize(16);
 	return true;

@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "charabase.h"
 #include "waitstate.h"
 #include "battlestate.h"

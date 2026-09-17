@@ -1,4 +1,4 @@
-#include "pch.h"
+﻿#include "pch.h"
 #include "waitstate.h"
 
 void WaitState::Enter(CharaBase* owner)

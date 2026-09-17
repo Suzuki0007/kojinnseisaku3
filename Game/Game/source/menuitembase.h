@@ -87,3 +87,17 @@ public:
 		return 0;
 	}
 };
+
+
+class MenuItemDebugCamera : public MenuItemBase
+{
+public:
+	MenuItemDebugCamera(void* param, std::string text) : MenuItemBase(param, text) {}
+	virtual int Selected()
+	{
+		ModeGame* game = static_cast<ModeGame*>(_param);
+		Camera* camera = game->GetCamera();
+		camera->SetDebugMode(!camera->GetDebugMode());
+		return 1;
+	}
+};

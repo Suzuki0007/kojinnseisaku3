@@ -26,6 +26,11 @@ namespace
 
 	constexpr float attackCameraFollow = 0.5f;
 	constexpr float attackCameraMaxDistance = 100.0f;
+
+	constexpr float debugMoveSpeed = 10.0f;         // デバッグカメラの移動速度
+	constexpr float debugYawSpeed = 0.03f;        // 左右回転の感度
+	constexpr float debugPitchSpeed = 0.03f;        // 上下回転の感度
+	constexpr float debugPitchMax = PIOver2 - 0.01f; // ほぼ真上/真下まで見られるように
 }
 
 bool Camera::Initialize()
@@ -84,8 +89,79 @@ void Camera::ApplyShakeOffset(const Vec4& offset)
 	_v_target = v::VAdd(_v_target, shakeOffset);
 }
 
+void Camera::SetDebugMode(bool enable)
+{
+	if(enable && !_debugMode)
+	{
+		// 通常カメラの現在位置・向きをデバッグカメラの初期値として引き継ぐ
+		_debugPos = _v_pos;
+
+		Vec4 forward = GetForward();
+		_debugYaw = std::atan2(forward.z, forward.x);
+		_debugPitch = std::asin(clamp::MyClamp(forward.y, -1.0f, 1.0f));
+	}
+
+	_debugMode = enable;
+}
+
+bool Camera::DebugProcess()
+{
+	InputDevice& input = InputLocator::Get();
+
+	float rx = input.GetRightStickX();
+	float ry = input.GetRightStickY();
+
+	// 右スティックで視点回転(通常カメラと同じ入力)
+	if(rx < -analogMin) { _debugYaw += debugYawSpeed; }
+	if(rx > analogMin)  { _debugYaw -= debugYawSpeed; }
+	if(ry > analogMin)  { _debugPitch -= debugPitchSpeed; }
+	if(ry < -analogMin) { _debugPitch += debugPitchSpeed; }
+
+	if(_debugPitch > debugPitchMax)  { _debugPitch = debugPitchMax; }
+	if(_debugPitch < -debugPitchMax) { _debugPitch = -debugPitchMax; }
+
+	// 現在の視線方向(forward)を球面座標から算出
+	Vec4 forward = v::VGet
+	(
+		std::cos(_debugPitch) * std::cos(_debugYaw),
+		std::sin(_debugPitch),
+		std::cos(_debugPitch) * std::sin(_debugYaw)
+	);
+	forward = v::VNorm(forward);
+
+	Vec4 right = v::VNorm(v::VCross(forward, Vec4::UnitY()));
+
+	// 左スティック相当(デジタル方向ボタン)で前後・左右移動
+	Vec4 moveInput = v::VGet(0.0f, 0.0f, 0.0f);
+
+	if(input.IsPress(InputButton::StickUp))    { moveInput = v::VAdd(moveInput, forward); }
+	if(input.IsPress(InputButton::StickDown))  { moveInput = v::VSub(moveInput, forward); }
+	if(input.IsPress(InputButton::StickRight)) { moveInput = v::VAdd(moveInput, right); }
+	if(input.IsPress(InputButton::StickLeft))  { moveInput = v::VSub(moveInput, right); }
+
+	if(v::VSize(moveInput) > kMinDistThreshold)
+	{
+		moveInput = v::VNorm(moveInput);
+		_debugPos = v::VAdd(_debugPos, v::VScale(moveInput, debugMoveSpeed));
+	}
+
+	// 上下移動(仮にLT/RTを割り当て。実際に空いているボタンに変更してください)
+	if(input.IsPress(InputButton::LeftTarget))  { _debugPos.y -= debugMoveSpeed; }
+	if(input.IsPress(InputButton::RightTarget)) { _debugPos.y += debugMoveSpeed; }
+
+	_v_pos = _debugPos;
+	_v_target = v::VAdd(_v_pos, forward);
+
+	return true;
+}
+
 bool Camera::Process()
 {
+	if(_debugMode)
+	{
+		return DebugProcess();
+	}
+
 	InputDevice& input = InputLocator::Get();
 
 	float rx = input.GetRightStickX();
@@ -173,16 +249,16 @@ void Camera::DrawDebugFov(float length) const
 
 bool Camera::Render()
 {
-	/*int x = 0, y = 0, size = 16;
-	SetFontSize(size);
-	DrawFormatString(x, y, GetColor(255, 0, 0), "Camera:"); y += size;
-	DrawFormatString(x, y, GetColor(255, 0, 0), "  target = (%5.2f, %5.2f, %5.2f)", _v_target.x, _v_target.y, _v_target.z); y += size;
-	DrawFormatString(x, y, GetColor(255, 0, 0), "  pos    = (%5.2f, %5.2f, %5.2f)", _v_pos.x, _v_pos.y, _v_pos.z); y += size;
-	float sx = _v_pos.x - _v_target.x;
-	float sz = _v_pos.z - _v_target.z;
-	float length = sqrt(sz * sz + sx * sx);
-	float rad = atan2(sz, sx);
-	float deg = RAD2DEG(rad);
-	DrawFormatString(x, y, GetColor(255, 0, 0), "  len = %5.2f, rad = %5.2f, deg = %5.2f", length, rad, deg); y += size;*/
+	//int x = 300, y = 0, size = 16;
+	//SetFontSize(size);
+	//DrawFormatString(x, y, GetColor(255, 0, 0), "Camera:"); y += size;
+	//DrawFormatString(x, y, GetColor(255, 0, 0), "  target = (%5.2f, %5.2f, %5.2f)", _v_target.x, _v_target.y, _v_target.z); y += size;
+	//DrawFormatString(x, y, GetColor(255, 0, 0), "  pos    = (%5.2f, %5.2f, %5.2f)", _v_pos.x, _v_pos.y, _v_pos.z); y += size;
+	//float sx = _v_pos.x - _v_target.x;
+	//float sz = _v_pos.z - _v_target.z;
+	//float length = sqrt(sz * sz + sx * sx);
+	//float rad = atan2(sz, sx);
+	//float deg = RAD2DEG(rad);
+	//DrawFormatString(x, y, GetColor(255, 0, 0), "  len = %5.2f, rad = %5.2f, deg = %5.2f", length, rad, deg); y += size;
 	return true;
 }

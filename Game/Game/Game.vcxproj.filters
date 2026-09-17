@@ -43,6 +43,9 @@
     <Filter Include="ヘッダー ファイル\ターゲット関連">
       <UniqueIdentifier>{65e796ac-3acd-4c12-bc2f-b89a14e2c304}</UniqueIdentifier>
     </Filter>
+    <Filter Include="シェーダー">
+      <UniqueIdentifier>{402a2524-865a-4be7-bb8b-177b3d2fae5b}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="source\modegame.h">
@@ -425,12 +428,6 @@
     <ClCompile Include="source\targetstrategybase.cpp">
       <Filter>ソース ファイル\ターゲット関連</Filter>
     </ClCompile>
-    <ClCompile Include="source\neartargetstrategy.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\targetcomponent.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
     <ClCompile Include="source\enemytargetprovider.cpp">
       <Filter>ソース ファイル</Filter>
     </ClCompile>
@@ -479,10 +476,16 @@
     <ClCompile Include="source\screenmotionblur.cpp">
       <Filter>ソース ファイル</Filter>
     </ClCompile>
+    <ClCompile Include="source\neartargetstrategy.cpp">
+      <Filter>ソース ファイル\ターゲット関連</Filter>
+    </ClCompile>
+    <ClCompile Include="source\targetcomponent.cpp">
+      <Filter>ソース ファイル\ターゲット関連</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <FxCompile Include="source\distortion.hlsl">
-      <Filter>ソース ファイル</Filter>
+      <Filter>シェーダー</Filter>
     </FxCompile>
   </ItemGroup>
 </Project>

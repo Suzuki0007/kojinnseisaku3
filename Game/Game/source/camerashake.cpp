@@ -1,4 +1,4 @@
-#include "pch.h"
+﻿#include "pch.h"
 #include "camerashake.h"
 
 CameraShake::CameraShake(std::unique_ptr<ICameraShakeStrategy> strategy)

@@ -20,7 +20,7 @@
 //#include "scenebase.h"
 //#include "gameobserver.h"
 
-#define CUBE_COUNT 6
+#define CUBE_COUNT 7
 #define ENEMY_COUNT 6
 
 namespace camera
@@ -89,6 +89,8 @@ public:
 	void RenderShadowCaster();
 	void RenderChara();
 	void RenderNormalScene();
+
+	Camera* GetCamera() const { return _camera; }
 
 	//virtual void OnChangeState(GameState state, int enemyId) override;
 

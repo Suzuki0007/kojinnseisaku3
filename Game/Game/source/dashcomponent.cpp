@@ -1,4 +1,4 @@
-#include "pch.h"
+﻿#include "pch.h"
 #include "dashcomponent.h"
 
 void DashComponent::Update(float deltaTime)

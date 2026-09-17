@@ -1,4 +1,4 @@
-#include "pch.h"
+﻿#include "pch.h"
 #include "animationcomponent.h"
 
 AnimationComponent::AnimationComponent(CharaBase& owner)

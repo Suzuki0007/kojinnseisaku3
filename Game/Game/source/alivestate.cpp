@@ -1,4 +1,4 @@
-#include "pch.h"
+﻿#include "pch.h"
 #include "alivestate.h"
 
 bool AliveState::ApplyDamage(float damage)

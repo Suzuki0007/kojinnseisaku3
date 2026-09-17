@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "camerashakestrategy.h"
 
 namespace shake

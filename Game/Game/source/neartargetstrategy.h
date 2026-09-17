@@ -1,9 +1,9 @@
-#pragma once
+﻿#pragma once
 #include "targetstrategybase.h"
 
 namespace dist
 {
-	static constexpr float MAX_DISTANCE = 3000.0f; // 最大距離
+	static constexpr float MAX_DISTANCE = 1500.0f; // 最大距離
 }
 
 // 画面中央に近いターゲットを選択する戦略

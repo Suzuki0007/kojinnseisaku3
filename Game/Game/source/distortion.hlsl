@@ -37,7 +37,7 @@ float4 main(PSIinput input) : SV_TARGET
 
         float offset = lerp(-1.0f, 1.0f, t); // サンプル位置を-1.0から1.0までの範囲で計算する
 
-        float2 sampleUv = uv + direction * STRENGTH * offset; // サンプル位置を計算する
+        float2 sampleUv = uv + direction * STRENGTH * offset; // サンプル位置を計算する(UV × 中央から外側へ向かう方向 × ブラーの強さ × サンプル位置
 
         sampleUv = saturate(sampleUv); // サンプル位置を0.0から1.0までの範囲に制限する
 
