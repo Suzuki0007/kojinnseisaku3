@@ -69,6 +69,10 @@
     <ClInclude Include="source\normalshakestrategy.h" />
     <ClInclude Include="source\rollcomponent.h" />
     <ClInclude Include="source\screenmotionblur.h" />
+    <ClInclude Include="source\soundmanager.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
     <ClInclude Include="source\stagedefinition.h" />
     <ClInclude Include="source\targetprovider.h" />
     <ClInclude Include="source\jumpcomponet.h" />
@@ -191,6 +195,10 @@
     <ClCompile Include="source\screenmotionblur.cpp" />
     <ClCompile Include="source\shadowmapcomponent.cpp" />
     <ClCompile Include="source\skysphere.cpp" />
+    <ClCompile Include="source\soundmanager.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
     <ClCompile Include="source\statemanager.cpp" />
     <ClCompile Include="source\targetcomponent.cpp" />
     <ClCompile Include="source\targetstrategybase.cpp" />

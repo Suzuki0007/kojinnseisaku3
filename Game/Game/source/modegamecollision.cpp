@@ -151,6 +151,11 @@ bool ModeGame::CharaToCubeCollision(CharaBase* chara, Cube* cube)
 		return false;
 	}
 
+	if(chara == player && chara->GetStatus() == CharaBase::STATUS::ATTACK)
+	{
+		return false;
+	}
+
 	if(cube->GetVertexCount() == 0)
 	{
 		return false;
@@ -164,6 +169,12 @@ bool ModeGame::CharaToCubeCollision(CharaBase* chara, Cube* cube)
 	mymath::AABB box = cube->GetAABB();
 	Vec4 pos = chara->GetPos();
 	float r = (float)chara->GetCollisionR();
+
+	float cubeExtraY = 60.0f; // キューブのAABBのY方向の余白
+	box.min.y -= cubeExtraY;
+
+	float cubeMaxY = 30.0f; // キューブのAABBのY方向の最大値
+	box.max.y -= cubeMaxY;
 
 	if(!IsHitSphereAABB(pos, r, box))
 	{
@@ -247,8 +258,9 @@ bool ModeGame::CharaToCubeCollision(CharaBase* chara, Cube* cube)
 
 	if(_d_use_collision && _resolve_on_y && _landed_on_up)
 	{
-		// プレイヤーが「空中攻撃中」であれば即時に着地フラグを立てない
-		if(!player->IsAscending())
+		bool isDescending = chara->GetPos().y < chara->GetOldPos().y;
+
+		if(isDescending)
 		{
 			bool suppressLand = false;
 			if(player != nullptr)
@@ -259,11 +271,10 @@ bool ModeGame::CharaToCubeCollision(CharaBase* chara, Cube* cube)
 					suppressLand = true;
 				}
 			}
-
-			// 位置はキューブ上に合わせるが、攻撃中なら着地フラグは次フレーム以降に任せる
+			// 当たったY位置をキャラ座標にする
 			Vec4 tmpPos = chara->GetPos();
-			float y_offset = 0.0f;  // 必要なら調整
-			tmpPos.y = box.max.y + y_offset;
+			float y_offset = 0.0f;
+			tmpPos.y = box.max.y;
 			chara->SetPos(tmpPos);
 
 			if(!suppressLand)

@@ -10,6 +10,7 @@ CharaBase::CharaBase()
 	: _jump(std::make_unique<JumpComponent>(*this))
 	, _roll(std::make_unique<RollComponent>(*this))
 	, _dash(std::make_unique<DashComponent>(*this))
+	//, _sound(std::make_unique<SoundManager>())
 	, _targetComponent(nullptr)
 {}
 

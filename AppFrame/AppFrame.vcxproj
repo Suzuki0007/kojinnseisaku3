@@ -243,6 +243,7 @@
     <ClInclude Include="source\Sound\sounditemstatic.h" />
     <ClInclude Include="source\Sound\sounditemstream.h" />
     <ClInclude Include="source\Sound\sounditemvoice.h" />
+    <ClInclude Include="source\Sound\soundloader.h" />
     <ClInclude Include="source\Sound\soundserver.h" />
     <ClInclude Include="source\state\statemachine.h" />
   </ItemGroup>
@@ -383,6 +384,7 @@
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
     </ClCompile>
     <ClCompile Include="source\Sound\sounditembase.cpp" />
+    <ClCompile Include="source\Sound\soundloader.cpp" />
     <ClCompile Include="source\Sound\soundserver.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

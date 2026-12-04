@@ -29,7 +29,7 @@ float4 main(PSIinput input) : SV_TARGET
 
     float4 color = float4(0.0f, 0.0f, 0.0f, 0.0f);
 
-	[unroll] // このforループを可能なら展開して処理してください
+	[unroll] // このforループを可能なら展開して処理する
 
     for (int i = 0; i < SAMPLE_COUNT; i++)
     {

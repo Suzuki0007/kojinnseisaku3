@@ -50,7 +50,7 @@ public:
 	void ExcecuteMovement(const Vec4& v, CharaBase::STATUS oldStatus);
 	void ChangeAnim(CharaBase::STATUS next);
 	void UpdateJump();
-	void CancelAttackCube() override;
+	void CancelAttackCube() override;// 攻撃をキャンセルする
 	void RotateToward(const Vec4& targetDir, float maxAngle);
 
 	void Targeting(InputDevice& input);

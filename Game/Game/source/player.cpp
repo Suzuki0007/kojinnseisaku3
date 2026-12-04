@@ -294,6 +294,7 @@ void Player::Targeting(InputDevice& input)
 	if(!_targetComponent->HasTarget())
 	{
 		_targetComponent->AcquireTarget();
+		//_sound->Play("LockOnSE");
 	}
 
 	if(input.IsTrigger(InputButton::LeftTarget))

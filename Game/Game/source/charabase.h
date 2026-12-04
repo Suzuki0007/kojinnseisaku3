@@ -3,6 +3,7 @@
 #include "camera.h"
 #include "battlereceiver.h"
 #include "speedcomponent.h"
+#include "soundmanager.h"
 
 
 #include "pch.h"
@@ -128,6 +129,7 @@ protected:
 	std::unique_ptr<JumpComponent> _jump;
 	std::unique_ptr<RollComponent> _roll;
 	std::unique_ptr<DashComponent> _dash;
+	//std::unique_ptr<SoundManager> _sound;
 	TargetComponent* _targetComponent{ nullptr };
 
 	AnimConfig _animConfig; // アニメーション名の設定

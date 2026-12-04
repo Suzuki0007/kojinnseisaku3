@@ -97,20 +97,16 @@ bool soundserver::SoundServer::Del(SoundItemBase* sound)
     // イテレータを使って安全に erase する
     for(auto it = _v.begin(); it != _v.end(); ++it)
     {
-        if(it->second && it->second.get() == sound)
+        if(it->second.get() == sound)
         {
             if(_bIsUpdate)
             {
                 // 所有権を _vDel に移して _v から erase する（後で一括削除）
                 _vDel[it->first] = it->second;
-                _v.erase(it);
             }
             else
             {
-                std::string name = it->first;
-                // _v[name] は at::spc<SoundItemBase>* なので delete してから erase
-                delete _v[name].get();
-                _v.erase(name);
+				_v.erase(it);
             }
             return true;
         }
