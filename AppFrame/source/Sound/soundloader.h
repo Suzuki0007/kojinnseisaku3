@@ -1,6 +1,7 @@
 ﻿#pragma once
 #include "soundserver.h" 
 
+// サウンドをロードするクラス
 class SoundLoader
 {
 public:

@@ -1,9 +1,4 @@
-/*********************************************************************/
-// * \file   sounditembgm.h
-// * \brief  BGMÄ¶ƒNƒ‰ƒX
-// *
-// * \author —é–Ø—T‹H
-/*********************************************************************/
+ï»¿// æŽˆæ¥­
 
 #pragma once
 #include "sounditemstream.h"
@@ -11,7 +6,7 @@
 
 class SoundServer;
 
-// BGMÄ¶ƒNƒ‰ƒX
+// BGMå†ç”Ÿã‚¯ãƒ©ã‚¹
 namespace soundserver
 {
 	class SoundItemBGM : public SoundItemStream
@@ -27,14 +22,14 @@ namespace soundserver
 		{
 			if(_soundServer)
 			{
-				_soundServer->StopType(TYPE::BGM); // ‘¼‚ÌBGM‚ð’âŽ~‚·‚é
+				_soundServer->StopType(TYPE::BGM); // ä»–ã®BGMã‚’åœæ­¢ã™ã‚‹
 			}
 
-			StreamLoad();	// ƒXƒgƒŠ[ƒ€Ä¶‚Ì‚à‚Ì‚ðƒ[ƒh‚·‚é
+			StreamLoad();	// ã‚¹ãƒˆãƒªãƒ¼ãƒ å†ç”Ÿã®ã‚‚ã®ã‚’ãƒ­ãƒ¼ãƒ‰ã™ã‚‹
 
 			if(IsPlay() == false)
 			{
-				PlayMem(DX_PLAYTYPE_LOOP);		// ƒ‹[ƒvÄ¶‚ÅÄ¶‚·‚é
+				PlayMem(DX_PLAYTYPE_LOOP);		// ãƒ«ãƒ¼ãƒ—å†ç”Ÿã§å†ç”Ÿã™ã‚‹
 			}
 		}
 	};

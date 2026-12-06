@@ -1,4 +1,5 @@
 ﻿#pragma once
+#include "pch.h"
 
 template <void (*DeleteFunc)(int)>
 class SafeHandle

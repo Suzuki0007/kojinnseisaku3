@@ -1,9 +1,4 @@
-/*********************************************************************/
-// * \file   sounditemse.h
-// * \brief  SEÄ¶ƒNƒ‰ƒX
-// *
-// * \author —é–Ø—T‹H
-/*********************************************************************/
+ï»¿// æŽˆæ¥­
 
 #pragma once
 #include "sounditemstatic.h"
@@ -21,11 +16,11 @@ namespace soundserver
 
 		virtual void Play()override
 		{
-			// –¢ƒ[ƒh‚È‚çƒ[ƒh‚µ‚Ä‚©‚çÄ¶‚·‚éi“¯Šúƒ[ƒhj
+			// æœªãƒ­ãƒ¼ãƒ‰ãªã‚‰ãƒ­ãƒ¼ãƒ‰ã—ã¦ã‹ã‚‰å†ç”Ÿã™ã‚‹ï¼ˆåŒæœŸãƒ­ãƒ¼ãƒ‰ï¼‰
 			if(_iSoundHandle == -1)
 			{
 				_iSoundHandle = LoadMem(_sFileName);
-				// ƒ[ƒhŽ¸”s‚È‚ç‰½‚à‚µ‚È‚¢
+				// ãƒ­ãƒ¼ãƒ‰å¤±æ•—ãªã‚‰ä½•ã‚‚ã—ãªã„
 				if(_iSoundHandle == -1)
 				{
 					return;
@@ -34,7 +29,7 @@ namespace soundserver
 
 			this->Stop();
 			int playType;
-			// ƒ‹[ƒvƒtƒ‰ƒO‚ª—§‚Á‚Ä‚¢‚é‚©‚ÅÄ¶ƒ^ƒCƒv‚ðØ‚è‘Ö‚¦‚é
+			// ãƒ«ãƒ¼ãƒ—ãƒ•ãƒ©ã‚°ãŒç«‹ã£ã¦ã„ã‚‹ã‹ã§å†ç”Ÿã‚¿ã‚¤ãƒ—ã‚’åˆ‡ã‚Šæ›¿ãˆã‚‹
 			if(_iFlag & FLG_LOOP)
 			{
 				playType = DX_PLAYTYPE_LOOP;

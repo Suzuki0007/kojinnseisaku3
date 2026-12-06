@@ -1,7 +1,7 @@
-﻿#include "pch.h"
+﻿// 授業
+
+#include "pch.h"
 #include "ModeBase.h"
-
-
 
 ModeBase::ModeBase()
 {

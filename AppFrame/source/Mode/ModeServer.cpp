@@ -1,4 +1,6 @@
-﻿#include "pch.h"
+﻿// 授業
+
+#include "pch.h"
 #include "ModeServer.h"
 
 

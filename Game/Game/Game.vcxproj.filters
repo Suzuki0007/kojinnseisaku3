@@ -22,20 +22,8 @@
     <Filter Include="ヘッダー ファイル\コンポーネント">
       <UniqueIdentifier>{fc74a41a-4c24-4ba3-b4f3-f6a3d106ba91}</UniqueIdentifier>
     </Filter>
-    <Filter Include="ヘッダー ファイル\アプリケーション">
-      <UniqueIdentifier>{7edfb03f-1f44-4c63-bcff-1816ee431923}</UniqueIdentifier>
-    </Filter>
     <Filter Include="ヘッダー ファイル\アクション">
       <UniqueIdentifier>{960efb2f-9325-4432-8758-aa0a241f6033}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="ヘッダー ファイル\コマンド">
-      <UniqueIdentifier>{e67890eb-e777-4868-b3b5-5ef1d4412bac}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="ヘッダー ファイル\シーン">
-      <UniqueIdentifier>{41afd577-0e8b-4f21-afbb-19d4fd4b0bcd}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="ヘッダー ファイル\コマンド\受信者">
-      <UniqueIdentifier>{de1bee08-ce91-43ae-af41-c982021ff6b9}</UniqueIdentifier>
     </Filter>
     <Filter Include="ソース ファイル\ターゲット関連">
       <UniqueIdentifier>{73bee73a-2944-4e65-a0cf-0ef32863a025}</UniqueIdentifier>
@@ -46,84 +34,369 @@
     <Filter Include="シェーダー">
       <UniqueIdentifier>{402a2524-865a-4be7-bb8b-177b3d2fae5b}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\Lua側へ">
+      <UniqueIdentifier>{ac591f7e-48c5-467b-b32a-a02a84a619ca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\アプリケーショングローバル">
+      <UniqueIdentifier>{eefec6b7-d907-4917-99e5-b172024c5c31}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\アプリケーションメイン">
+      <UniqueIdentifier>{1bb9355d-8cc2-4596-896c-06eaa1e77ec6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\コンポーネント">
+      <UniqueIdentifier>{3400fb00-9171-4bb0-9b33-fcf34a960459}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\コンポーネント\HPのコンポーネント">
+      <UniqueIdentifier>{593a4b2a-4b85-4d47-88a8-cdd7221cf733}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\コンポーネント\アニメーションコンポーネント">
+      <UniqueIdentifier>{671a34c5-e864-4949-920c-40caf194bbbb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\コンポーネント\ジャンプコンポーネント">
+      <UniqueIdentifier>{099b20d8-239e-44f1-9d4a-4e20a9d6b702}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\コンポーネント\影コンポーネント">
+      <UniqueIdentifier>{e4420a31-519c-4516-b83a-102131a13cca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\コンポーネント\攻撃コンポーネント">
+      <UniqueIdentifier>{108c2a67-3bb1-4cc0-87e3-df9ba0390ba3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\コンポーネント\ダッシュコンポーネント">
+      <UniqueIdentifier>{f9f5e65f-0b90-4a42-92af-607379c79fd9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\コンポーネント\滞空コンポーネント">
+      <UniqueIdentifier>{e6c7e27e-180e-4d0b-95eb-f4364cfb9ce5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\コンポーネント\マップコンポーネント">
+      <UniqueIdentifier>{a2fb2f44-df95-4ad1-b819-c478b0031afe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\コンポーネント\ドッジロールコンポーネント">
+      <UniqueIdentifier>{62381f84-1339-4966-8f7f-0d3f08265b75}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ステートパターン\死亡ステート">
+      <UniqueIdentifier>{d06b9360-74da-4f91-81bc-05653e9f1b33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ステートパターン\生存ステート">
+      <UniqueIdentifier>{448e6fb2-4f03-4e76-bbc2-ab933d21fc99}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ターゲット関連\近くのターゲット">
+      <UniqueIdentifier>{946694c2-b625-4816-9539-b3b2db809ea8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\コンポーネント\ターゲットコンポーネント">
+      <UniqueIdentifier>{ccf91a8e-3d05-4587-be4c-e37b6fc8e702}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ターゲット関連\ターゲットベース">
+      <UniqueIdentifier>{30736bf8-beaa-4a0c-96eb-1955ad58572b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\攻撃アクション">
+      <UniqueIdentifier>{7725246e-ff84-4b1f-a2a9-8acc45872162}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\バトルコマンド入力">
+      <UniqueIdentifier>{1baa2c55-ffed-4e93-9295-a2b78f0e3a37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン">
+      <UniqueIdentifier>{a0fcbf29-967f-47e8-a522-8438f0727c8e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\カメラ">
+      <UniqueIdentifier>{9d558669-f36c-4231-8e0d-11e9d3a21208}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\カメラ\カメラシェイク">
+      <UniqueIdentifier>{54a53bf0-2f96-46a7-aad9-a17d4f91ad21}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\カメラ\カメラシェイク\カメラシェイク管理">
+      <UniqueIdentifier>{a6fc3a54-e56e-4fdf-b6ce-997217daa5a4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\キャラベース">
+      <UniqueIdentifier>{bc3b6730-33a5-48cb-8b67-5853ba37cc90}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\キューブ">
+      <UniqueIdentifier>{25750176-d137-41f2-9929-c632c3e5a291}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\エフェクトベース">
+      <UniqueIdentifier>{e1ac1fce-4ee2-45be-92cb-2669635d2965}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\エフェクトベース\ボムエフェクト">
+      <UniqueIdentifier>{53e2e264-129e-4a9e-a56c-bfda54d6c04f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\エフェクトベース\エフェクトファクトリー">
+      <UniqueIdentifier>{c83104da-514c-423d-a768-b5450fcc8d75}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\エフェクトベース\エフェクト管理">
+      <UniqueIdentifier>{da311c19-b03b-4653-b00c-0d5ff8bc9a64}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\敵ベース">
+      <UniqueIdentifier>{08e466ef-3ec0-4a62-9230-142009c8ab85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\敵ベース\敵">
+      <UniqueIdentifier>{bfdc863f-d94d-4a20-a89d-f9d480892e0b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\敵ベース\敵ファクトリー">
+      <UniqueIdentifier>{71e69a69-bb8c-4f2c-bf46-4fd23530a6d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\敵ベース\敵管理">
+      <UniqueIdentifier>{27500ee5-f658-4310-8e18-8535f5021d5e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\敵ベース\敵ターゲット情報">
+      <UniqueIdentifier>{2171b2f3-b653-4de5-aa4e-cde253787d1d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\ゴール">
+      <UniqueIdentifier>{8ce3b790-2532-4158-915b-6373889d64f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\エフェクトベース\キックエフェクト">
+      <UniqueIdentifier>{bbc3d666-34f2-4bb8-8881-e4645283d54a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\マップベース">
+      <UniqueIdentifier>{0602f2e7-88c1-45d7-8296-3bb03d187f6f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\メニュー">
+      <UniqueIdentifier>{2387d619-236e-49ce-a430-c8c19c2871fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\マップベース\マップ">
+      <UniqueIdentifier>{4c221456-a018-4ba4-90ed-e7dcaf61ccd2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\コリジョン">
+      <UniqueIdentifier>{5851f927-b87a-4c2f-91a9-63523cd54e11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\デバック">
+      <UniqueIdentifier>{e88d1447-47fd-4557-8dbc-0d791ea35660}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\初期化">
+      <UniqueIdentifier>{1916a776-b5eb-4063-b06f-4b64ee1f7b38}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\ゲームオーバー">
+      <UniqueIdentifier>{2b14d84e-8734-4465-808a-68d54603ee3b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\メニュー\メニュー選択">
+      <UniqueIdentifier>{c7168caa-30b5-4492-ad6b-a60d1fec1dd5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\タイトル">
+      <UniqueIdentifier>{0c287d67-b821-4f43-ad9d-726d430d0b67}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\カメラ\カメラシェイク\カメラの揺れの計算">
+      <UniqueIdentifier>{b81f2dd1-892a-459a-9597-f7b8f23f3b80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\オブジェクトベース">
+      <UniqueIdentifier>{ab8d8778-62f4-44ab-bb9c-05832d737c04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\オブジェクト管理ベース">
+      <UniqueIdentifier>{f2779b8b-a299-4db1-9007-2483b864aa05}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\プレイヤーベース">
+      <UniqueIdentifier>{49d3f8bd-4496-46fd-ba61-f5ba3a2a85bb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ブラーのフラグ">
+      <UniqueIdentifier>{32413323-9c87-451e-9ef6-a9c0d1c723da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ゲームメイン\マップベース\スカイスフィア">
+      <UniqueIdentifier>{48c00ad9-8d9d-4d75-9c13-3ba7ae184bf7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ステートパターン\ステート管理">
+      <UniqueIdentifier>{b1e21004-be61-4af6-a5e3-92148e7c3535}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\アクション\バトルアクション">
+      <UniqueIdentifier>{4fb9e9c2-1519-4e4b-bab3-d26deadea865}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\アクション\攻撃アクション">
+      <UniqueIdentifier>{d3a674fe-ca52-43ed-a68c-54b986dbf969}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\アプリケーショングローバル">
+      <UniqueIdentifier>{7edfb03f-1f44-4c63-bcff-1816ee431923}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\アプリケーションメイン">
+      <UniqueIdentifier>{6faf9ea5-960f-4a64-8594-7213de47f592}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\コンポーネント\HPのコンポーネント">
+      <UniqueIdentifier>{4006079c-2ce2-43c6-b881-5d44f519584d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\コンポーネント\ターゲットコンポーネント">
+      <UniqueIdentifier>{506ac3f9-9422-457f-a37a-0fe4091bb446}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\コンポーネント\ドッジロールコンポーネント">
+      <UniqueIdentifier>{eb4a02b1-0fa7-4afc-8f30-452a47192601}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\コンポーネント\マップコンポーネント">
+      <UniqueIdentifier>{80be0185-a86e-494e-b155-b34db8da79af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\コンポーネント\滞空コンポーネント">
+      <UniqueIdentifier>{524be928-970d-4bd6-9ad5-7fc6fad9f5ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\コンポーネント\ダッシュコンポーネント">
+      <UniqueIdentifier>{8dcc1dae-9a14-4406-a6ce-ae864a5da4e4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\コンポーネント\攻撃コンポーネント">
+      <UniqueIdentifier>{f1b6877d-da4c-4c0e-b667-328a59529f10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\コンポーネント\影コンポーネント">
+      <UniqueIdentifier>{caeca1ff-8d40-4c2c-9c47-d94b57c5f369}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\コンポーネント\アニメーションコンポーネント">
+      <UniqueIdentifier>{000e7191-c365-48cc-a321-543d3a4d6d31}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\コンポーネント\スピードコンポーネント">
+      <UniqueIdentifier>{d7520804-08f1-43b6-a706-ac36d00df7f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム">
+      <UniqueIdentifier>{04b9cb45-4bbc-4fe6-82e5-bec478be047e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\エフェクトベース">
+      <UniqueIdentifier>{d9cfdef6-1428-4069-933e-8cc00e81d530}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\エフェクトベース\ボムエフェクト">
+      <UniqueIdentifier>{688c0d38-7583-4254-a527-bc863ef16652}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\カメラ">
+      <UniqueIdentifier>{bed5d8ee-3f46-498d-8e19-c0fb04eed72e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\カメラ\カメラシェイク">
+      <UniqueIdentifier>{c039cbb1-6f9d-4f1d-83e0-3a35e819450d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\カメラ\カメラシェイク\カメラシェイク管理">
+      <UniqueIdentifier>{9c9b7075-9e34-4f70-b157-d3dea7fffca3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\カメラ\カメラシェイク\カメラシェイクステート">
+      <UniqueIdentifier>{cbb3f004-fca0-459f-8936-a4eddad2603f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\カメラ\カメラシェイク\カメラシェイクの紐付け">
+      <UniqueIdentifier>{f75fae85-d937-40b6-a482-b5955130ba77}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\キャラベース">
+      <UniqueIdentifier>{2ecc03da-5318-4808-b98a-c327a8d62613}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\エフェクトベース\エフェクト管理">
+      <UniqueIdentifier>{9c9b039f-779f-4bf0-9ada-bb948ad1dd33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\エフェクトベース\エフェクトファクトリー">
+      <UniqueIdentifier>{89ff4780-97bd-4cb6-9777-804f3634535d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\キューブ">
+      <UniqueIdentifier>{e1a3efde-ec7f-4d62-91a2-fcc20158ac55}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\敵ベース">
+      <UniqueIdentifier>{e77a2ef7-b2b0-418e-9ba3-787e27bfdbde}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\敵ベース\敵">
+      <UniqueIdentifier>{f74bd944-5a8a-4091-a544-3d8ed9fa2225}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\敵ベース\敵ターゲット情報">
+      <UniqueIdentifier>{cc893625-f2c4-4cec-87a3-6631f57ce917}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\敵ベース\敵管理">
+      <UniqueIdentifier>{0ff51e1a-0b8f-4ade-8e45-4b54170353f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\敵ベース\敵ファクトリー">
+      <UniqueIdentifier>{b7f969d2-aaf9-4fe4-b2c5-0627fa4dfcd6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\ゴール">
+      <UniqueIdentifier>{b36f8a1b-ddb5-4a59-8020-43fa9f798a20}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\カメラ\ヒットストップ">
+      <UniqueIdentifier>{ab802955-e230-46fa-9bf1-665075796c38}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\カメラ\ヒットストップ\ヒットストップ情報">
+      <UniqueIdentifier>{71f66fb8-1023-4067-b2f9-82ba4aa33e51}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\カメラ\ヒットストップ\ヒットストップ管理">
+      <UniqueIdentifier>{8d2fb833-63be-4012-a4bc-d6df42572d91}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Lua側へ">
+      <UniqueIdentifier>{a0798644-76c2-4e0b-be38-beaf501ae2f9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\エフェクトベース\キックエフェクト">
+      <UniqueIdentifier>{d31fec7c-78de-4ce5-8c1d-ac8c87495f84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\マップベース">
+      <UniqueIdentifier>{119b5da1-5ffa-43de-a154-32b3190aa0e0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\メニュー">
+      <UniqueIdentifier>{e269134d-49fa-40ca-9c83-5e7ffa171d20}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\マップベース\マップ">
+      <UniqueIdentifier>{e04f2310-4a46-440d-96a5-0f0a62af50e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\ゲームオーバー">
+      <UniqueIdentifier>{59faf933-c653-4b4e-924c-8c9602f639c1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\メニュー\メニュー選択">
+      <UniqueIdentifier>{9a59a1e8-1589-4f92-a8f1-db510e7b9208}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\バトルコマンド入力">
+      <UniqueIdentifier>{e67890eb-e777-4868-b3b5-5ef1d4412bac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\バトルコマンド入力\受信者">
+      <UniqueIdentifier>{de1bee08-ce91-43ae-af41-c982021ff6b9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\タイトル">
+      <UniqueIdentifier>{a0f3bc54-b75a-41c9-afe4-57f161b663aa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ターゲット関連\ターゲットベース">
+      <UniqueIdentifier>{243a4a67-b6bb-4023-921d-1141f8c9d2e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ターゲット関連\近くのターゲット">
+      <UniqueIdentifier>{2f984a67-adb0-46c1-a400-48d0e47ebc58}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ターゲット関連\ターゲットの情報">
+      <UniqueIdentifier>{8f22ef1e-543d-496a-bf15-fdb9a8d891e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ターゲット関連\敵ターゲットの情報">
+      <UniqueIdentifier>{1a8bc949-948d-45d2-8cb5-f1e38cc16eea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\カメラ\カメラシェイク\カメラの揺れの計算">
+      <UniqueIdentifier>{e532c84b-22bd-4402-9b80-350f971e6848}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\オブジェクトベース">
+      <UniqueIdentifier>{93ab0cf0-eff8-46d4-a6c2-8b014c47b943}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\オブジェクトベース\オブジェクトファクトリー">
+      <UniqueIdentifier>{7e255e7e-0b73-41da-aa62-5238a784d047}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\オブジェクトベース\オブジェクト管理ベース">
+      <UniqueIdentifier>{85417fcc-033a-474d-b9f3-6653d30f32e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\プレイヤーベース">
+      <UniqueIdentifier>{695ba9bb-0576-4804-94c7-336491d702ef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\プレイヤーベース\プレイヤー1">
+      <UniqueIdentifier>{a51817c7-653d-4c4a-b686-369afc3a4a99}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\プレイヤーベース\プレイヤー2">
+      <UniqueIdentifier>{dc69d651-cfdb-478c-96ea-b8eef029ed9d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\プレイヤーベース\プレイヤー3">
+      <UniqueIdentifier>{3bb46997-01df-44b5-9ff8-c43050c24ee6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\プレイヤーベース\プレイヤーファクトリー">
+      <UniqueIdentifier>{cba855fa-7f7a-46e1-bbe3-0ed3fcaa35c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\プレイヤーベース\プレイヤー管理">
+      <UniqueIdentifier>{ccd02447-8d9f-4129-ae78-78f763a4157b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\リソースパス">
+      <UniqueIdentifier>{ddab0065-7a8b-4044-8bf7-fa8a2e4d2adb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ブラーのフラグ">
+      <UniqueIdentifier>{b5c41a3a-472c-4359-a749-ea147e885d30}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\メインゲーム\マップベース\スカイスフィア">
+      <UniqueIdentifier>{e066bbf7-9372-48bd-a59d-9cf661795724}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ステートパターン\生存ステート">
+      <UniqueIdentifier>{9132bff0-f715-4e35-8eee-ab9204d3e2f6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ステートパターン\バトルステート">
+      <UniqueIdentifier>{08d72e11-dc78-4f7f-b6b2-c8e47b4c20cf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ステートパターン\死亡ステート">
+      <UniqueIdentifier>{16c3d3ba-4e6e-4ed5-a1a2-a20af345b4de}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ステートパターン\ステート管理">
+      <UniqueIdentifier>{b4d2a290-cb37-4700-906a-c61042b954f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ステートパターン\待機ステート">
+      <UniqueIdentifier>{9ab05b52-ec0c-4b53-92df-e0b998472221}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="source\modegame.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\modeeffekseer.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\modemenu.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\camera.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\charabase.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\menuitembase.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\player.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\objectbase.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\map.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\cube.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\playerbase.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\enemybase.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\enemy.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\modetitle.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\PlayerManager.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\playerfactory.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\objectfactory.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\objectmanagerbase.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
     <ClInclude Include="source\pch.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\enemyfactory.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\enemymanager.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\scenebase.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\worldscene.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\gameobserver.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\scenefactory.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\lua_cmd.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
     <ClInclude Include="source\tolua_cmd\luaglue_cmd.h">
@@ -132,255 +405,222 @@
     <ClInclude Include="source\luabase.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
-    <ClInclude Include="source\mapbase.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\resourcepath.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\skysphere.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\shadowmapcomponent.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\player2.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\Player3.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\alivestate.h">
-      <Filter>ヘッダー ファイル\ステートパターン</Filter>
-    </ClInclude>
-    <ClInclude Include="source\deadstate.h">
-      <Filter>ヘッダー ファイル\ステートパターン</Filter>
-    </ClInclude>
-    <ClInclude Include="source\waitstate.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\statemanager.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
     <ClInclude Include="source\deadcomponent.h">
-      <Filter>ヘッダー ファイル\コンポーネント</Filter>
-    </ClInclude>
-    <ClInclude Include="source\healthcomponent.h">
       <Filter>ヘッダー ファイル\コンポーネント</Filter>
     </ClInclude>
     <ClInclude Include="source\jumpcomponet.h">
       <Filter>ヘッダー ファイル\コンポーネント</Filter>
     </ClInclude>
-    <ClInclude Include="source\maprendercomponent.h">
-      <Filter>ヘッダー ファイル\コンポーネント</Filter>
-    </ClInclude>
     <ClInclude Include="source\applicationglobal.h">
-      <Filter>ヘッダー ファイル\アプリケーション</Filter>
-    </ClInclude>
-    <ClInclude Include="source\applicationmain.h">
-      <Filter>ヘッダー ファイル\アプリケーション</Filter>
-    </ClInclude>
-    <ClInclude Include="source\attackaction.h">
-      <Filter>ヘッダー ファイル\アクション</Filter>
-    </ClInclude>
-    <ClInclude Include="source\battleaction.h">
-      <Filter>ヘッダー ファイル\アクション</Filter>
+      <Filter>ヘッダー ファイル\アプリケーショングローバル</Filter>
     </ClInclude>
     <ClInclude Include="source\battlecommandmenu.h">
-      <Filter>ヘッダー ファイル\コマンド</Filter>
-    </ClInclude>
-    <ClInclude Include="source\battlescene.h">
-      <Filter>ヘッダー ファイル\シーン</Filter>
+      <Filter>ヘッダー ファイル\バトルコマンド入力</Filter>
     </ClInclude>
     <ClInclude Include="source\battlereceiver.h">
-      <Filter>ヘッダー ファイル\コマンド\受信者</Filter>
-    </ClInclude>
-    <ClInclude Include="source\battlestate.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\animationcomponent.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\speedcomponent.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\targetstrategybase.h">
-      <Filter>ヘッダー ファイル\ターゲット関連</Filter>
-    </ClInclude>
-    <ClInclude Include="source\targetstrategy.h">
-      <Filter>ヘッダー ファイル\ターゲット関連</Filter>
-    </ClInclude>
-    <ClInclude Include="source\neartargetstrategy.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\targetcomponent.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\targetprovider.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\enemytargetprovider.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\effectbase.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\effectmanager.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\effectfactory.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\kickeffect.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\attackcomponent.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\rollcomponent.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\dashcomponent.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\bombeffect.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\goal.h">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>ヘッダー ファイル\バトルコマンド入力\受信者</Filter>
     </ClInclude>
     <ClInclude Include="source\stagedefinition.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\hangtimecomponent.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\modegameover.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\hitstopmanager.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\hitinfo.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\camerashakestrategy.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\camerashakestate.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\normalshakestrategy.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\camerashake.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\camerashakemanager.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\screenmotionblur.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
     <ClInclude Include="source\soundmanager.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
+    <ClInclude Include="source\battleaction.h">
+      <Filter>ヘッダー ファイル\アクション\バトルアクション</Filter>
+    </ClInclude>
+    <ClInclude Include="source\attackaction.h">
+      <Filter>ヘッダー ファイル\アクション\攻撃アクション</Filter>
+    </ClInclude>
+    <ClInclude Include="source\applicationmain.h">
+      <Filter>ヘッダー ファイル\アプリケーションメイン</Filter>
+    </ClInclude>
+    <ClInclude Include="source\healthcomponent.h">
+      <Filter>ヘッダー ファイル\コンポーネント\HPのコンポーネント</Filter>
+    </ClInclude>
+    <ClInclude Include="source\targetcomponent.h">
+      <Filter>ヘッダー ファイル\コンポーネント\ターゲットコンポーネント</Filter>
+    </ClInclude>
+    <ClInclude Include="source\rollcomponent.h">
+      <Filter>ヘッダー ファイル\コンポーネント\ドッジロールコンポーネント</Filter>
+    </ClInclude>
+    <ClInclude Include="source\maprendercomponent.h">
+      <Filter>ヘッダー ファイル\コンポーネント\マップコンポーネント</Filter>
+    </ClInclude>
+    <ClInclude Include="source\hangtimecomponent.h">
+      <Filter>ヘッダー ファイル\コンポーネント\滞空コンポーネント</Filter>
+    </ClInclude>
+    <ClInclude Include="source\dashcomponent.h">
+      <Filter>ヘッダー ファイル\コンポーネント\ダッシュコンポーネント</Filter>
+    </ClInclude>
+    <ClInclude Include="source\attackcomponent.h">
+      <Filter>ヘッダー ファイル\コンポーネント\攻撃コンポーネント</Filter>
+    </ClInclude>
+    <ClInclude Include="source\shadowmapcomponent.h">
+      <Filter>ヘッダー ファイル\コンポーネント\影コンポーネント</Filter>
+    </ClInclude>
+    <ClInclude Include="source\animationcomponent.h">
+      <Filter>ヘッダー ファイル\コンポーネント\アニメーションコンポーネント</Filter>
+    </ClInclude>
+    <ClInclude Include="source\speedcomponent.h">
+      <Filter>ヘッダー ファイル\コンポーネント\スピードコンポーネント</Filter>
+    </ClInclude>
+    <ClInclude Include="source\bombeffect.h">
+      <Filter>ヘッダー ファイル\メインゲーム\エフェクトベース\ボムエフェクト</Filter>
+    </ClInclude>
+    <ClInclude Include="source\camera.h">
+      <Filter>ヘッダー ファイル\メインゲーム\カメラ</Filter>
+    </ClInclude>
+    <ClInclude Include="source\camerashake.h">
+      <Filter>ヘッダー ファイル\メインゲーム\カメラ\カメラシェイク</Filter>
+    </ClInclude>
+    <ClInclude Include="source\camerashakemanager.h">
+      <Filter>ヘッダー ファイル\メインゲーム\カメラ\カメラシェイク\カメラシェイク管理</Filter>
+    </ClInclude>
+    <ClInclude Include="source\camerashakestate.h">
+      <Filter>ヘッダー ファイル\メインゲーム\カメラ\カメラシェイク\カメラシェイクステート</Filter>
+    </ClInclude>
+    <ClInclude Include="source\camerashakestrategy.h">
+      <Filter>ヘッダー ファイル\メインゲーム\カメラ\カメラシェイク\カメラシェイクの紐付け</Filter>
+    </ClInclude>
+    <ClInclude Include="source\charabase.h">
+      <Filter>ヘッダー ファイル\メインゲーム\キャラベース</Filter>
+    </ClInclude>
+    <ClInclude Include="source\effectbase.h">
+      <Filter>ヘッダー ファイル\メインゲーム\エフェクトベース</Filter>
+    </ClInclude>
+    <ClInclude Include="source\effectmanager.h">
+      <Filter>ヘッダー ファイル\メインゲーム\エフェクトベース\エフェクト管理</Filter>
+    </ClInclude>
+    <ClInclude Include="source\effectfactory.h">
+      <Filter>ヘッダー ファイル\メインゲーム\エフェクトベース\エフェクトファクトリー</Filter>
+    </ClInclude>
+    <ClInclude Include="source\cube.h">
+      <Filter>ヘッダー ファイル\メインゲーム\キューブ</Filter>
+    </ClInclude>
+    <ClInclude Include="source\enemybase.h">
+      <Filter>ヘッダー ファイル\メインゲーム\敵ベース</Filter>
+    </ClInclude>
+    <ClInclude Include="source\enemy.h">
+      <Filter>ヘッダー ファイル\メインゲーム\敵ベース\敵</Filter>
+    </ClInclude>
+    <ClInclude Include="source\enemytargetprovider.h">
+      <Filter>ヘッダー ファイル\メインゲーム\敵ベース\敵ターゲット情報</Filter>
+    </ClInclude>
+    <ClInclude Include="source\enemymanager.h">
+      <Filter>ヘッダー ファイル\メインゲーム\敵ベース\敵管理</Filter>
+    </ClInclude>
+    <ClInclude Include="source\enemyfactory.h">
+      <Filter>ヘッダー ファイル\メインゲーム\敵ベース\敵ファクトリー</Filter>
+    </ClInclude>
+    <ClInclude Include="source\goal.h">
+      <Filter>ヘッダー ファイル\メインゲーム\ゴール</Filter>
+    </ClInclude>
+    <ClInclude Include="source\hitinfo.h">
+      <Filter>ヘッダー ファイル\メインゲーム\カメラ\ヒットストップ\ヒットストップ情報</Filter>
+    </ClInclude>
+    <ClInclude Include="source\hitstopmanager.h">
+      <Filter>ヘッダー ファイル\メインゲーム\カメラ\ヒットストップ\ヒットストップ管理</Filter>
+    </ClInclude>
+    <ClInclude Include="source\lua_cmd.h">
+      <Filter>ヘッダー ファイル\Lua側へ</Filter>
+    </ClInclude>
+    <ClInclude Include="source\kickeffect.h">
+      <Filter>ヘッダー ファイル\メインゲーム\エフェクトベース\キックエフェクト</Filter>
+    </ClInclude>
+    <ClInclude Include="source\mapbase.h">
+      <Filter>ヘッダー ファイル\メインゲーム\マップベース</Filter>
+    </ClInclude>
+    <ClInclude Include="source\modeeffekseer.h">
+      <Filter>ヘッダー ファイル\メインゲーム\エフェクトベース</Filter>
+    </ClInclude>
+    <ClInclude Include="source\modegame.h">
+      <Filter>ヘッダー ファイル\メインゲーム</Filter>
+    </ClInclude>
+    <ClInclude Include="source\map.h">
+      <Filter>ヘッダー ファイル\メインゲーム\マップベース\マップ</Filter>
+    </ClInclude>
+    <ClInclude Include="source\modemenu.h">
+      <Filter>ヘッダー ファイル\メインゲーム\メニュー</Filter>
+    </ClInclude>
+    <ClInclude Include="source\modegameover.h">
+      <Filter>ヘッダー ファイル\メインゲーム\ゲームオーバー</Filter>
+    </ClInclude>
+    <ClInclude Include="source\menuitembase.h">
+      <Filter>ヘッダー ファイル\メインゲーム\メニュー\メニュー選択</Filter>
+    </ClInclude>
+    <ClInclude Include="source\modetitle.h">
+      <Filter>ヘッダー ファイル\メインゲーム\タイトル</Filter>
+    </ClInclude>
+    <ClInclude Include="source\targetstrategybase.h">
+      <Filter>ヘッダー ファイル\ターゲット関連\ターゲットベース</Filter>
+    </ClInclude>
+    <ClInclude Include="source\neartargetstrategy.h">
+      <Filter>ヘッダー ファイル\ターゲット関連\近くのターゲット</Filter>
+    </ClInclude>
+    <ClInclude Include="source\targetstrategy.h">
+      <Filter>ヘッダー ファイル\ターゲット関連\ターゲットの情報</Filter>
+    </ClInclude>
+    <ClInclude Include="source\targetprovider.h">
+      <Filter>ヘッダー ファイル\ターゲット関連\敵ターゲットの情報</Filter>
+    </ClInclude>
+    <ClInclude Include="source\normalshakestrategy.h">
+      <Filter>ヘッダー ファイル\メインゲーム\カメラ\カメラシェイク\カメラの揺れの計算</Filter>
+    </ClInclude>
+    <ClInclude Include="source\objectbase.h">
+      <Filter>ヘッダー ファイル\メインゲーム\オブジェクトベース</Filter>
+    </ClInclude>
+    <ClInclude Include="source\objectfactory.h">
+      <Filter>ヘッダー ファイル\メインゲーム\オブジェクトベース\オブジェクトファクトリー</Filter>
+    </ClInclude>
+    <ClInclude Include="source\objectmanagerbase.h">
+      <Filter>ヘッダー ファイル\メインゲーム\オブジェクトベース\オブジェクト管理ベース</Filter>
+    </ClInclude>
+    <ClInclude Include="source\playerbase.h">
+      <Filter>ヘッダー ファイル\メインゲーム\プレイヤーベース</Filter>
+    </ClInclude>
+    <ClInclude Include="source\player.h">
+      <Filter>ヘッダー ファイル\メインゲーム\プレイヤーベース\プレイヤー1</Filter>
+    </ClInclude>
+    <ClInclude Include="source\player2.h">
+      <Filter>ヘッダー ファイル\メインゲーム\プレイヤーベース\プレイヤー2</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Player3.h">
+      <Filter>ヘッダー ファイル\メインゲーム\プレイヤーベース\プレイヤー3</Filter>
+    </ClInclude>
+    <ClInclude Include="source\playerfactory.h">
+      <Filter>ヘッダー ファイル\メインゲーム\プレイヤーベース\プレイヤーファクトリー</Filter>
+    </ClInclude>
+    <ClInclude Include="source\PlayerManager.h">
+      <Filter>ヘッダー ファイル\メインゲーム\プレイヤーベース\プレイヤー管理</Filter>
+    </ClInclude>
+    <ClInclude Include="source\resourcepath.h">
+      <Filter>ヘッダー ファイル\リソースパス</Filter>
+    </ClInclude>
+    <ClInclude Include="source\screenmotionblur.h">
+      <Filter>ヘッダー ファイル\ブラーのフラグ</Filter>
+    </ClInclude>
+    <ClInclude Include="source\skysphere.h">
+      <Filter>ヘッダー ファイル\メインゲーム\マップベース\スカイスフィア</Filter>
+    </ClInclude>
+    <ClInclude Include="source\alivestate.h">
+      <Filter>ヘッダー ファイル\ステートパターン\生存ステート</Filter>
+    </ClInclude>
+    <ClInclude Include="source\battlestate.h">
+      <Filter>ヘッダー ファイル\ステートパターン\バトルステート</Filter>
+    </ClInclude>
+    <ClInclude Include="source\deadstate.h">
+      <Filter>ヘッダー ファイル\ステートパターン\死亡ステート</Filter>
+    </ClInclude>
+    <ClInclude Include="source\statemanager.h">
+      <Filter>ヘッダー ファイル\ステートパターン\ステート管理</Filter>
+    </ClInclude>
+    <ClInclude Include="source\waitstate.h">
+      <Filter>ヘッダー ファイル\ステートパターン\待機ステート</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="source\applicationmain.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\modegame.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\applicationglobal.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\modeeffekseer.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\modemenu.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\camera.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\charabase.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\menuitembase.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\player.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\objectbase.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\map.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\cube.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\modegamedebug.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\modegameobject.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\playerbase.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\enemybase.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\enemy.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\modegamecollision.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\modetitle.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\PlayerManager.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\playerfactory.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\objectmanagerbase.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
     <ClCompile Include="source\pch.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\jumpcomponet.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\healthcomponent.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\enemyfactory.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\enemymanager.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\worldscene.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\battlescene.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\gameobserver.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\scenefactory.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\lua_cmd.cpp">
       <Filter>ソース ファイル</Filter>
     </ClCompile>
     <ClCompile Include="source\tolua_cmd\luaglue_cmd.cpp">
@@ -389,104 +629,185 @@
     <ClCompile Include="source\luabase.cpp">
       <Filter>ソース ファイル</Filter>
     </ClCompile>
-    <ClCompile Include="source\mapbase.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\skysphere.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\shadowmapcomponent.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\attackaction.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\battlecommandmenu.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\maprendercomponent.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\player2.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\Player3.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\alivestate.cpp">
-      <Filter>ソース ファイル\ステートパターン</Filter>
-    </ClCompile>
-    <ClCompile Include="source\deadstate.cpp">
-      <Filter>ソース ファイル\ステートパターン</Filter>
-    </ClCompile>
     <ClCompile Include="source\waitstate.cpp">
       <Filter>ソース ファイル</Filter>
     </ClCompile>
-    <ClCompile Include="source\statemanager.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\animationcomponent.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\targetstrategybase.cpp">
-      <Filter>ソース ファイル\ターゲット関連</Filter>
-    </ClCompile>
-    <ClCompile Include="source\enemytargetprovider.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\effectbase.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\effectmanager.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\effectfactory.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\kickeffect.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\attackcomponent.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\rollcomponent.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\dashcomponent.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\bombeffect.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\goal.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\hangtimecomponent.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\modegameover.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\normalshakestrategy.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\camerashake.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\camerashakemanager.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\screenmotionblur.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\neartargetstrategy.cpp">
-      <Filter>ソース ファイル\ターゲット関連</Filter>
-    </ClCompile>
-    <ClCompile Include="source\targetcomponent.cpp">
-      <Filter>ソース ファイル\ターゲット関連</Filter>
-    </ClCompile>
     <ClCompile Include="source\soundmanager.cpp">
       <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="source\lua_cmd.cpp">
+      <Filter>ソース ファイル\Lua側へ</Filter>
+    </ClCompile>
+    <ClCompile Include="source\applicationglobal.cpp">
+      <Filter>ソース ファイル\アプリケーショングローバル</Filter>
+    </ClCompile>
+    <ClCompile Include="source\applicationmain.cpp">
+      <Filter>ソース ファイル\アプリケーションメイン</Filter>
+    </ClCompile>
+    <ClCompile Include="source\healthcomponent.cpp">
+      <Filter>ソース ファイル\コンポーネント\HPのコンポーネント</Filter>
+    </ClCompile>
+    <ClCompile Include="source\animationcomponent.cpp">
+      <Filter>ソース ファイル\コンポーネント\アニメーションコンポーネント</Filter>
+    </ClCompile>
+    <ClCompile Include="source\jumpcomponet.cpp">
+      <Filter>ソース ファイル\コンポーネント\ジャンプコンポーネント</Filter>
+    </ClCompile>
+    <ClCompile Include="source\shadowmapcomponent.cpp">
+      <Filter>ソース ファイル\コンポーネント\影コンポーネント</Filter>
+    </ClCompile>
+    <ClCompile Include="source\attackcomponent.cpp">
+      <Filter>ソース ファイル\コンポーネント\攻撃コンポーネント</Filter>
+    </ClCompile>
+    <ClCompile Include="source\dashcomponent.cpp">
+      <Filter>ソース ファイル\コンポーネント\ダッシュコンポーネント</Filter>
+    </ClCompile>
+    <ClCompile Include="source\hangtimecomponent.cpp">
+      <Filter>ソース ファイル\コンポーネント\滞空コンポーネント</Filter>
+    </ClCompile>
+    <ClCompile Include="source\maprendercomponent.cpp">
+      <Filter>ソース ファイル\コンポーネント\マップコンポーネント</Filter>
+    </ClCompile>
+    <ClCompile Include="source\rollcomponent.cpp">
+      <Filter>ソース ファイル\コンポーネント\ドッジロールコンポーネント</Filter>
+    </ClCompile>
+    <ClCompile Include="source\deadstate.cpp">
+      <Filter>ソース ファイル\ステートパターン\死亡ステート</Filter>
+    </ClCompile>
+    <ClCompile Include="source\alivestate.cpp">
+      <Filter>ソース ファイル\ステートパターン\生存ステート</Filter>
+    </ClCompile>
+    <ClCompile Include="source\neartargetstrategy.cpp">
+      <Filter>ソース ファイル\ターゲット関連\近くのターゲット</Filter>
+    </ClCompile>
+    <ClCompile Include="source\targetcomponent.cpp">
+      <Filter>ソース ファイル\コンポーネント\ターゲットコンポーネント</Filter>
+    </ClCompile>
+    <ClCompile Include="source\targetstrategybase.cpp">
+      <Filter>ソース ファイル\ターゲット関連\ターゲットベース</Filter>
+    </ClCompile>
+    <ClCompile Include="source\attackaction.cpp">
+      <Filter>ソース ファイル\攻撃アクション</Filter>
+    </ClCompile>
+    <ClCompile Include="source\battlecommandmenu.cpp">
+      <Filter>ソース ファイル\バトルコマンド入力</Filter>
+    </ClCompile>
+    <ClCompile Include="source\camera.cpp">
+      <Filter>ソース ファイル\ゲームメイン\カメラ</Filter>
+    </ClCompile>
+    <ClCompile Include="source\bombeffect.cpp">
+      <Filter>ソース ファイル\ゲームメイン\エフェクトベース\ボムエフェクト</Filter>
+    </ClCompile>
+    <ClCompile Include="source\camerashake.cpp">
+      <Filter>ソース ファイル\ゲームメイン\カメラ\カメラシェイク</Filter>
+    </ClCompile>
+    <ClCompile Include="source\camerashakemanager.cpp">
+      <Filter>ソース ファイル\ゲームメイン\カメラ\カメラシェイク\カメラシェイク管理</Filter>
+    </ClCompile>
+    <ClCompile Include="source\charabase.cpp">
+      <Filter>ソース ファイル\ゲームメイン\キャラベース</Filter>
+    </ClCompile>
+    <ClCompile Include="source\cube.cpp">
+      <Filter>ソース ファイル\ゲームメイン\キューブ</Filter>
+    </ClCompile>
+    <ClCompile Include="source\effectbase.cpp">
+      <Filter>ソース ファイル\ゲームメイン\エフェクトベース</Filter>
+    </ClCompile>
+    <ClCompile Include="source\effectfactory.cpp">
+      <Filter>ソース ファイル\ゲームメイン\エフェクトベース\エフェクトファクトリー</Filter>
+    </ClCompile>
+    <ClCompile Include="source\effectmanager.cpp">
+      <Filter>ソース ファイル\ゲームメイン\エフェクトベース\エフェクト管理</Filter>
+    </ClCompile>
+    <ClCompile Include="source\enemybase.cpp">
+      <Filter>ソース ファイル\ゲームメイン\敵ベース</Filter>
+    </ClCompile>
+    <ClCompile Include="source\enemy.cpp">
+      <Filter>ソース ファイル\ゲームメイン\敵ベース\敵</Filter>
+    </ClCompile>
+    <ClCompile Include="source\enemyfactory.cpp">
+      <Filter>ソース ファイル\ゲームメイン\敵ベース\敵ファクトリー</Filter>
+    </ClCompile>
+    <ClCompile Include="source\enemymanager.cpp">
+      <Filter>ソース ファイル\ゲームメイン\敵ベース\敵管理</Filter>
+    </ClCompile>
+    <ClCompile Include="source\enemytargetprovider.cpp">
+      <Filter>ソース ファイル\ゲームメイン\敵ベース\敵ターゲット情報</Filter>
+    </ClCompile>
+    <ClCompile Include="source\goal.cpp">
+      <Filter>ソース ファイル\ゲームメイン\ゴール</Filter>
+    </ClCompile>
+    <ClCompile Include="source\kickeffect.cpp">
+      <Filter>ソース ファイル\ゲームメイン\エフェクトベース\キックエフェクト</Filter>
+    </ClCompile>
+    <ClCompile Include="source\mapbase.cpp">
+      <Filter>ソース ファイル\ゲームメイン\マップベース</Filter>
+    </ClCompile>
+    <ClCompile Include="source\modeeffekseer.cpp">
+      <Filter>ソース ファイル\ゲームメイン\エフェクトベース</Filter>
+    </ClCompile>
+    <ClCompile Include="source\map.cpp">
+      <Filter>ソース ファイル\ゲームメイン\マップベース\マップ</Filter>
+    </ClCompile>
+    <ClCompile Include="source\modegame.cpp">
+      <Filter>ソース ファイル\ゲームメイン</Filter>
+    </ClCompile>
+    <ClCompile Include="source\modegamecollision.cpp">
+      <Filter>ソース ファイル\ゲームメイン\コリジョン</Filter>
+    </ClCompile>
+    <ClCompile Include="source\modegamedebug.cpp">
+      <Filter>ソース ファイル\ゲームメイン\デバック</Filter>
+    </ClCompile>
+    <ClCompile Include="source\modegameobject.cpp">
+      <Filter>ソース ファイル\ゲームメイン\初期化</Filter>
+    </ClCompile>
+    <ClCompile Include="source\modegameover.cpp">
+      <Filter>ソース ファイル\ゲームメイン\ゲームオーバー</Filter>
+    </ClCompile>
+    <ClCompile Include="source\modemenu.cpp">
+      <Filter>ソース ファイル\ゲームメイン\メニュー</Filter>
+    </ClCompile>
+    <ClCompile Include="source\menuitembase.cpp">
+      <Filter>ソース ファイル\ゲームメイン\メニュー\メニュー選択</Filter>
+    </ClCompile>
+    <ClCompile Include="source\modetitle.cpp">
+      <Filter>ソース ファイル\ゲームメイン\タイトル</Filter>
+    </ClCompile>
+    <ClCompile Include="source\normalshakestrategy.cpp">
+      <Filter>ソース ファイル\ゲームメイン\カメラ\カメラシェイク\カメラの揺れの計算</Filter>
+    </ClCompile>
+    <ClCompile Include="source\objectbase.cpp">
+      <Filter>ソース ファイル\ゲームメイン\オブジェクトベース</Filter>
+    </ClCompile>
+    <ClCompile Include="source\objectmanagerbase.cpp">
+      <Filter>ソース ファイル\ゲームメイン\オブジェクト管理ベース</Filter>
+    </ClCompile>
+    <ClCompile Include="source\player.cpp">
+      <Filter>ソース ファイル\ゲームメイン\プレイヤーベース</Filter>
+    </ClCompile>
+    <ClCompile Include="source\player2.cpp">
+      <Filter>ソース ファイル\ゲームメイン\プレイヤーベース</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Player3.cpp">
+      <Filter>ソース ファイル\ゲームメイン\プレイヤーベース</Filter>
+    </ClCompile>
+    <ClCompile Include="source\playerbase.cpp">
+      <Filter>ソース ファイル\ゲームメイン\プレイヤーベース</Filter>
+    </ClCompile>
+    <ClCompile Include="source\playerfactory.cpp">
+      <Filter>ソース ファイル\ゲームメイン\プレイヤーベース</Filter>
+    </ClCompile>
+    <ClCompile Include="source\PlayerManager.cpp">
+      <Filter>ソース ファイル\ゲームメイン\プレイヤーベース</Filter>
+    </ClCompile>
+    <ClCompile Include="source\screenmotionblur.cpp">
+      <Filter>ソース ファイル\ブラーのフラグ</Filter>
+    </ClCompile>
+    <ClCompile Include="source\skysphere.cpp">
+      <Filter>ソース ファイル\ゲームメイン\マップベース\スカイスフィア</Filter>
+    </ClCompile>
+    <ClCompile Include="source\statemanager.cpp">
+      <Filter>ソース ファイル\ステートパターン\ステート管理</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>

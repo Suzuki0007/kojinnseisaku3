@@ -1,10 +1,4 @@
-/*********************************************************************/
-// * \file   sounditemoneshot.h
-// * \brief  OneShotÄ¶ƒNƒ‰ƒX
-// *
-// * \author —é–Ø—T‹H
-/*********************************************************************/
-
+ï»¿// æŽˆæ¥­
 #pragma once
 #include "sounditemstream.h"
 #include "soundserver.h"
@@ -21,8 +15,8 @@ namespace soundserver
 
 		virtual void Play()override
 		{
-			StreamLoad();	// ƒXƒgƒŠ[ƒ€Ä¶‚Ì‚à‚Ì‚ðƒ[ƒh‚·‚é
-			PlayMem(DX_PLAYTYPE_BACK);		// 1‰ñ‚Ì‚ÝÄ¶‚ÅÄ¶‚·‚é
+			StreamLoad();	// ã‚¹ãƒˆãƒªãƒ¼ãƒ å†ç”Ÿã®ã‚‚ã®ã‚’ãƒ­ãƒ¼ãƒ‰ã™ã‚‹
+			PlayMem(DX_PLAYTYPE_BACK);		// 1å›žã®ã¿å†ç”Ÿã§å†ç”Ÿã™ã‚‹
 		}
 
 		virtual void Update() override
@@ -31,7 +25,7 @@ namespace soundserver
 			base::Update();
 			if(sound != -1 && _iSoundHandle == -1)
 			{
-				// Ä¶‚³‚ê‚Ä‚¢‚½‚ªUnload()‚³‚ê‚Ä‚¢‚éê‡AŽ©•ª‚ðíœ
+				// å†ç”Ÿã•ã‚Œã¦ã„ãŸãŒUnload()ã•ã‚Œã¦ã„ã‚‹å ´åˆã€è‡ªåˆ†ã‚’å‰Šé™¤
 				_soundServer->Del(this);
 			}
 		}

@@ -28,10 +28,6 @@
     <ClInclude Include="source\battleaction.h" />
     <ClInclude Include="source\battlecommandmenu.h" />
     <ClInclude Include="source\battlereceiver.h" />
-    <ClInclude Include="source\battlescene.h">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
-    </ClInclude>
     <ClInclude Include="source\battlestate.h" />
     <ClInclude Include="source\bombeffect.h" />
     <ClInclude Include="source\camera.h" />
@@ -52,10 +48,6 @@
     <ClInclude Include="source\enemyfactory.h" />
     <ClInclude Include="source\enemymanager.h" />
     <ClInclude Include="source\enemytargetprovider.h" />
-    <ClInclude Include="source\gameobserver.h">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
-    </ClInclude>
     <ClInclude Include="source\goal.h" />
     <ClInclude Include="source\hangtimecomponent.h" />
     <ClInclude Include="source\healthcomponent.h" />
@@ -98,14 +90,6 @@
     <ClInclude Include="source\playerfactory.h" />
     <ClInclude Include="source\PlayerManager.h" />
     <ClInclude Include="source\resourcepath.h" />
-    <ClInclude Include="source\scenebase.h">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
-    </ClInclude>
-    <ClInclude Include="source\scenefactory.h">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
-    </ClInclude>
     <ClInclude Include="source\shadowmapcomponent.h" />
     <ClInclude Include="source\skysphere.h" />
     <ClInclude Include="source\speedcomponent.h" />
@@ -115,10 +99,6 @@
     <ClInclude Include="source\targetstrategybase.h" />
     <ClInclude Include="source\tolua_cmd\luaglue_cmd.h" />
     <ClInclude Include="source\waitstate.h" />
-    <ClInclude Include="source\worldscene.h">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
-    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="source\alivestate.cpp" />
@@ -128,10 +108,6 @@
     <ClCompile Include="source\attackaction.cpp" />
     <ClCompile Include="source\attackcomponent.cpp" />
     <ClCompile Include="source\battlecommandmenu.cpp" />
-    <ClCompile Include="source\battlescene.cpp">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
-    </ClCompile>
     <ClCompile Include="source\bombeffect.cpp" />
     <ClCompile Include="source\camera.cpp" />
     <ClCompile Include="source\camerashake.cpp" />
@@ -148,10 +124,6 @@
     <ClCompile Include="source\enemyfactory.cpp" />
     <ClCompile Include="source\enemymanager.cpp" />
     <ClCompile Include="source\enemytargetprovider.cpp" />
-    <ClCompile Include="source\gameobserver.cpp">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
-    </ClCompile>
     <ClCompile Include="source\goal.cpp" />
     <ClCompile Include="source\hangtimecomponent.cpp" />
     <ClCompile Include="source\healthcomponent.cpp" />
@@ -188,10 +160,6 @@
     <ClCompile Include="source\playerfactory.cpp" />
     <ClCompile Include="source\PlayerManager.cpp" />
     <ClCompile Include="source\rollcomponent.cpp" />
-    <ClCompile Include="source\scenefactory.cpp">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
-    </ClCompile>
     <ClCompile Include="source\screenmotionblur.cpp" />
     <ClCompile Include="source\shadowmapcomponent.cpp" />
     <ClCompile Include="source\skysphere.cpp" />
@@ -206,10 +174,6 @@
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">NotUsing</PrecompiledHeader>
     </ClCompile>
     <ClCompile Include="source\waitstate.cpp" />
-    <ClCompile Include="source\worldscene.cpp">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
-    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <FxCompile Include="source\distortion.hlsl">

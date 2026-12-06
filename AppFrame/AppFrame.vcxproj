@@ -248,12 +248,10 @@
     <ClInclude Include="source\state\statemachine.h" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="source\animation\animationclip.cpp" />
     <ClCompile Include="source\Application\applicationbase.cpp" />
     <ClCompile Include="source\Application\winmain.cpp" />
     <ClCompile Include="source\CFile\CFile.cpp" />
     <ClCompile Include="source\CFile\utf8sjis.cpp" />
-    <ClCompile Include="source\Handle\safehandle.cpp" />
     <ClCompile Include="source\Input\inputlocator.cpp">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
     </ClCompile>

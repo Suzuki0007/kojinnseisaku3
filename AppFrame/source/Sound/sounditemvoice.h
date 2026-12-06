@@ -1,9 +1,4 @@
-/*********************************************************************/
-// * \file   sounditemvoice.h
-// * \brief  ƒ{ƒCƒXƒNƒ‰ƒX
-// *
-// * \author —é–Ø—T‹H
-/*********************************************************************/
+ï»¿// æˆæ¥­
 
 #pragma once
 #include "sounditemstream.h"
@@ -20,10 +15,10 @@ namespace soundserver
 
 		virtual void Play()override
 		{
-			StreamLoad();	// ƒXƒgƒŠ[ƒ€Ä¶‚Ì‚à‚Ì‚ğƒ[ƒh‚·‚é
+			StreamLoad();	// ã‚¹ãƒˆãƒªãƒ¼ãƒ å†ç”Ÿã®ã‚‚ã®ã‚’ãƒ­ãƒ¼ãƒ‰ã™ã‚‹
 			if(IsPlay() == false)
 			{
-				PlayMem(DX_PLAYTYPE_BACK);		// 1‰ñ‚Ì‚İÄ¶‚ÅÄ¶‚·‚é
+				PlayMem(DX_PLAYTYPE_BACK);		// 1å›ã®ã¿å†ç”Ÿã§å†ç”Ÿã™ã‚‹
 			}
 		}
 	};
